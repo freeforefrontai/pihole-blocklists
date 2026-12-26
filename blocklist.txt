@@ -13,3 +13,7 @@
 ! ManageEngine (apex + all subdomains)
 ||manageengine.com^
 ||manageengine.eu^
+
+! Zoho EU (apex + all subdomains)
+||zoho.eu^
+||zohoaccl.eu^
