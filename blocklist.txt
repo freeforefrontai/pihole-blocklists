@@ -1,0 +1,11 @@
+! Custom Pi-hole v6 blocklist (freeforefrontai/pihole-blocklists)
+! Format: Adblock / ABP (supported natively by Pi-hole v6 gravity)
+
+! SentinelOne (apex + all subdomains)
+||sentinelone.net^
+
+! Zscaler ZIA (web proxy / PAC only — leaves *.zpath.net ZPA untouched)
+||gateway.zscaler.net^
+||pac.zscaler.net^
+||www.zscaler.com^
+||mobile.zscaler.net^

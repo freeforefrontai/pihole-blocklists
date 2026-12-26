@@ -1,0 +1,5 @@
+https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
+https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/wildcard/ultimate-onlydomains.txt
+https://raw.githubusercontent.com/Bryantdl7/pihole-blocklists/refs/heads/main/dns-https-block.txt
+https://blocklist.sefinek.net/generated/v1/0.0.0.0/ads/blocklistproject/youtube.fork.txt
+https://raw.githubusercontent.com/freeforefrontai/pihole-blocklists/main/blocklist.txt
