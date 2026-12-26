@@ -12,3 +12,4 @@
 
 ! ManageEngine (apex + all subdomains)
 ||manageengine.com^
+||manageengine.eu^
