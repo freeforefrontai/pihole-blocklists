@@ -17,3 +17,6 @@
 ! Zoho EU (apex + all subdomains)
 ||zoho.eu^
 ||zohoaccl.eu^
+
+! Geordie AI (apex + all subdomains)
+||geordie.ai^
